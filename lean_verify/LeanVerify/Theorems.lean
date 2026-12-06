@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hippos_amphibious_bridge_reentrancy_blocked
+#print axioms hippos_amphibious_bridge_underpaid_rejected
+#print axioms hippos_amphibious_bridge_zero_owner_rejected
+#print axioms hippos_amphibious_bridge_mint_preserves_cap
+#print axioms hippos_amphibious_bridge_mint_conserves_supply_diff
+end LeanVerify
